@@ -6,7 +6,7 @@ The clock can be adapted to suit different hardware options. Here is a list of t
 
 I used a Lolin D1 Mini clone with ESP8266. These are widely & cheaply available from the usual suspects.
 You could also get the genuine article from
-[Lolin D1 Mini](https://docs.wemos.cc/en/latest/d1/d1_mini_3.1.0.html).
+[Lolin](https://docs.wemos.cc/en/latest/d1/d1_mini_3.1.0.html).
 
 ## DS3231 Real Time Clock
 
